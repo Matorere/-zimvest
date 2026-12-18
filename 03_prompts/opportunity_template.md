@@ -1,0 +1,15 @@
+# Opportunity: <name>
+- Sector:
+- Location (province/city):
+- Stage: idea / planning / operating / expansion
+- Promoter / owner (verified? Y/N):
+- Minimum investment (amount + currency):
+- Investment type: equity / debt / JV / lease / listed shares / fund
+- Expected return range (with assumptions):
+- Time horizon / payback:
+- Licences and approvals held:
+- Land/asset ownership proof:
+- Key risks:
+- Contact / how to verify:
+- Source document(s) and date:
+- Last updated:
